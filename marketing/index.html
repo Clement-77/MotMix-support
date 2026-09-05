@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MotMix — Le quiz qui muscle ta culture</title>
+<meta name="description" content="MotMix : 3 400+ questions de culture générale et jeux de mots en français. Teste-toi, apprends à chaque partie, grimpe les niveaux.">
+<meta property="og:title" content="MotMix — Quiz & Mots">
+<meta property="og:description" content="3 400+ questions de culture générale en français. Joue, apprends, progresse.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+  :root{--bg:#0E0C1A;--surface:#171430;--border:#2B2554;--text:#F0EDFF;--muted:#9A90C9;
+    --violet:#8B5CFF;--pink:#FF3D7F;--cyan:#22D3EE;--orange:#FF7A2B;--gold:#FFC53D;
+    --display:'Unbounded','Avenir Next',system-ui,sans-serif;--body:'Space Grotesk','Helvetica Neue',Arial,sans-serif}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);line-height:1.6;overflow-x:hidden}
+  .wrap{max-width:960px;margin:0 auto;padding:0 22px}
+  /* hero */
+  .hero{text-align:center;padding:70px 22px 56px;position:relative}
+  .tiles{display:inline-flex;gap:11px;margin-bottom:30px}
+  .tile{width:60px;height:60px;border-radius:15px;display:grid;place-items:center;font-family:var(--display);font-weight:900;font-size:27px;
+    background:linear-gradient(180deg,#262148,#1B1738);border:1px solid #3A3468;box-shadow:inset 0 11px 0 rgba(255,255,255,.06),inset 0 -6px 0 rgba(0,0,0,.32),0 10px 22px rgba(0,0,0,.45)}
+  .tile.v{background:linear-gradient(180deg,#9B70FF,#6A2BE8);border-color:#B79AFF;color:#fff;box-shadow:inset 0 11px 0 rgba(255,255,255,.14),0 12px 26px rgba(124,79,255,.45)}
+  .tile.p{background:linear-gradient(180deg,#FF7BAE,#FF3D7F);border-color:#FFA9C8;color:#fff;box-shadow:inset 0 11px 0 rgba(255,255,255,.16),0 12px 26px rgba(255,61,127,.4)}
+  .tile.c{background:linear-gradient(180deg,#4BE3F7,#0FA8C8);border-color:#9DEFFB;color:#04303B;box-shadow:inset 0 11px 0 rgba(255,255,255,.2),0 12px 26px rgba(34,211,238,.35)}
+  .tile:nth-child(1){transform:rotate(-5deg)}.tile:nth-child(2){transform:rotate(3deg)}.tile:nth-child(3){transform:rotate(-2deg)}
+  .tile:nth-child(4){transform:rotate(4deg)}.tile:nth-child(5){transform:rotate(-3deg)}.tile:nth-child(6){transform:rotate(6deg)}
+  h1{font-family:var(--display);font-weight:800;font-size:clamp(30px,6vw,50px);line-height:1.12;margin:0 0 18px;text-wrap:balance}
+  h1 .g{background:linear-gradient(90deg,var(--pink),var(--violet),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{color:var(--muted);font-size:clamp(16px,2.4vw,19px);max-width:52ch;margin:0 auto 34px}
+  .kpis{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+  .kpi{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:14px 22px;min-width:130px}
+  .kpi b{display:block;font-family:var(--display);font-weight:800;font-size:24px}
+  .kpi.p b{color:var(--pink)}.kpi.c b{color:var(--cyan)}.kpi.o b{color:var(--orange)}.kpi.v b{color:var(--violet)}
+  .kpi span{color:var(--muted);font-size:13px;font-weight:600}
+  /* features */
+  section{padding:56px 0}
+  .eyebrow{font-weight:700;letter-spacing:.2em;font-size:12px;color:var(--muted);text-transform:uppercase;text-align:center;margin:0 0 8px}
+  h2{font-family:var(--display);font-weight:700;font-size:clamp(24px,4vw,32px);text-align:center;margin:0 0 40px;text-wrap:balance}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:26px}
+  .dot{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-size:18px;margin-bottom:14px}
+  .card h3{font-family:var(--display);font-weight:700;font-size:17px;margin:0 0 8px}
+  .card p{color:var(--muted);margin:0}
+  /* cta */
+  .cta{background:linear-gradient(135deg,var(--violet),#B44FFF);border-radius:26px;padding:48px 26px;text-align:center;margin:20px 0 70px}
+  .cta h2{color:#fff;margin:0 0 10px}
+  .cta p{color:rgba(255,255,255,.9);max-width:44ch;margin:0 auto 24px}
+  .btn{display:inline-block;background:#fff;color:var(--violet);font-weight:800;text-decoration:none;padding:15px 34px;border-radius:14px;font-size:16px}
+  footer{border-top:1px solid var(--border);color:var(--muted);font-size:13.5px;text-align:center;padding:26px 0 60px}
+  footer a{color:var(--cyan);text-decoration:none;margin:0 8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div class="tiles" aria-hidden="true">
+      <span class="tile">M</span><span class="tile">O</span><span class="tile">T</span>
+      <span class="tile v">M</span><span class="tile p">I</span><span class="tile c">X</span>
+    </div>
+    <h1>Le quiz qui <span class="g">muscle ta culture</span></h1>
+    <p class="sub">3&nbsp;400+ questions de culture générale et jeux de mots, 100&nbsp;% en français. Des manches de 10&nbsp;questions chrono, et une correction qui t'apprend quelque chose à chaque fois.</p>
+    <div class="kpis">
+      <div class="kpi p"><b>3 400+</b><span>questions</span></div>
+      <div class="kpi c"><b>11</b><span>catégories</span></div>
+      <div class="kpi o"><b>1</b><span>défi par jour</span></div>
+      <div class="kpi v"><b>10</b><span>niveaux</span></div>
+    </div>
+  </div>
+
+  <section>
+    <p class="eyebrow">Pourquoi tu vas accrocher</p>
+    <h2>Simple à lancer, dur à lâcher</h2>
+    <div class="grid">
+      <div class="card"><div class="dot" style="background:rgba(139,92,255,.18)">🎯</div><h3>Onze univers</h3><p>Culture générale, histoire, sciences, géo, cinéma, sport, musique, mots… et des thèmes qui sortent de l'ordinaire&nbsp;: animé &amp; manga, tech, économie.</p></div>
+      <div class="card"><div class="dot" style="background:rgba(34,211,238,.18)">💡</div><h3>On apprend en jouant</h3><p>Chaque question difficile s'accompagne d'une explication. Tu ne fais pas que répondre&nbsp;: tu retiens.</p></div>
+      <div class="card"><div class="dot" style="background:rgba(255,122,43,.18)">⚡</div><h3>Le défi du jour</h3><p>Cinq questions, les mêmes pour tout le monde, récompenses doublées. Un rendez-vous quotidien qui fait revenir.</p></div>
+      <div class="card"><div class="dot" style="background:rgba(255,61,127,.18)">🏆</div><h3>Progression &amp; récompenses</h3><p>Gagne des pièces, monte de niveau, débloque succès, thèmes et avatars dessinés rien que pour MotMix.</p></div>
+      <div class="card"><div class="dot" style="background:rgba(255,197,61,.18)">🔒</div><h3>Zéro compte, zéro serveur</h3><p>Tout reste sur ton téléphone. Pas d'inscription, pas de collecte&nbsp;: tu ouvres et tu joues.</p></div>
+      <div class="card"><div class="dot" style="background:rgba(47,224,128,.18)">🚫</div><h3>Sans pubs si tu veux</h3><p>Un achat unique retire toutes les publicités, à vie. Sinon, on reste discrets.</p></div>
+    </div>
+  </section>
+
+  <div class="cta">
+    <h2>Prêt à te tester&nbsp;?</h2>
+    <p>MotMix arrive bientôt sur l'App Store. En attendant, une question&nbsp;? On est là.</p>
+    <a class="btn" href="mailto:clement.haond08@gmail.com?subject=MotMix">Nous contacter</a>
+  </div>
+
+  <footer>
+    MotMix — édité par Clément HAOND ·
+    <a href="../">Assistance</a> ·
+    <a href="../confidentialite/">Confidentialité</a> ·
+    <a href="../conditions/">Conditions</a>
+  </footer>
+</div>
+</body>
+</html>
