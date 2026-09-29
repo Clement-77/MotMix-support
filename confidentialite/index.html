@@ -22,6 +22,8 @@
   .updated{color:var(--muted);font-size:14px;margin:0}
   h2{font-family:var(--display);font-weight:700;font-size:17px;margin:38px 0 8px}
   p{color:#D6D0F5;max-width:66ch;margin:0 0 14px}
+  ul{color:#D6D0F5;max-width:66ch;margin:0 0 14px;padding-left:20px}
+  li{margin:6px 0}
   .intro{color:var(--muted)}
   a{color:var(--cyan)}
   .box{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:4px 22px;margin-top:12px}
@@ -35,35 +37,54 @@
   <header>
     <div class="tiles" aria-hidden="true"><span class="tile">M</span><span class="tile v">M</span><span class="tile p">I</span><span class="tile c">X</span></div>
     <h1>Politique de confidentialité</h1>
-    <p class="updated">MotMix · Dernière mise à jour&nbsp;: 1ᵉʳ septembre 2026</p>
+    <p class="updated">MotMix · Dernière mise à jour&nbsp;: 29 septembre 2026</p>
   </header>
 
-  <p class="intro">Cette politique explique quelles données MotMix traite et comment. En résumé&nbsp;: <strong>MotMix fonctionne sans compte et sans serveur</strong> — ta progression reste sur ton appareil, et nous ne collectons aucune donnée personnelle de notre côté.</p>
+  <p class="intro">Cette politique explique quelles données MotMix traite et comment. En résumé&nbsp;: <strong>MotMix se joue sans compte</strong>, et dans ce cas tout reste sur ton appareil. Si tu crées un compte avec «&nbsp;Sign in with Apple&nbsp;», ta progression est en plus sauvegardée sur nos serveurs, en France, pour te suivre d'un appareil à l'autre.</p>
 
   <div class="box">
-    <h2>Données stockées sur ton appareil</h2>
-    <p>Ta progression (scores, pièces, niveau, succès, réglages, avatar) est enregistrée uniquement sur ton appareil, en local. Elle n'est envoyée à aucun serveur et disparaît si tu supprimes l'application.</p>
+    <h2>Sans compte&nbsp;: tout reste sur ton appareil</h2>
+    <p>Tant que tu ne te connectes pas, ta progression (scores, pièces, niveau, succès, réglages, avatar) est enregistrée uniquement sur ton appareil, en local. Elle n'est envoyée à aucun serveur et disparaît si tu supprimes l'application. Le jeu est entièrement jouable ainsi&nbsp;: le compte est facultatif.</p>
 
-    <h2>Connexion avec Apple (facultative)</h2>
-    <p>Si tu utilises « Sign in with Apple », l'identifiant, le nom et l'adresse e-mail transmis par Apple sont stockés uniquement sur ton appareil pour personnaliser ton profil. Ils ne sont transmis à aucun serveur. Tu peux te déconnecter à tout moment depuis l'écran Profil.</p>
+    <h2>Avec un compte Apple (facultatif)</h2>
+    <p>Si tu utilises «&nbsp;Sign in with Apple&nbsp;», un compte MotMix est créé. Sont alors enregistrés sur nos serveurs&nbsp;:</p>
+    <ul>
+      <li>l'identifiant transmis par Apple&nbsp;;</li>
+      <li>ton nom et ton adresse e-mail, tels qu'Apple nous les communique (tu peux choisir de masquer ton adresse&nbsp;: nous ne recevons alors qu'un alias)&nbsp;;</li>
+      <li>ta progression&nbsp;: scores, pièces, niveau, succès, thèmes et avatars débloqués, préférences d'affichage et de langue.</li>
+    </ul>
+    <p>Ces données servent uniquement à faire fonctionner le jeu et à retrouver ta progression quand tu changes d'appareil. Elles ne sont ni revendues, ni transmises à des annonceurs, ni utilisées pour te suivre. Techniquement, seul ton compte peut y accéder&nbsp;: une règle de sécurité au niveau de la base de données restreint chaque ligne à son propriétaire.</p>
+
+    <h2>Hébergement</h2>
+    <p>Ces données sont hébergées par <strong>Supabase</strong> sur des serveurs situés en France (Union européenne). Elles n'en sortent pas. Voir la <a href="https://supabase.com/privacy" target="_blank" rel="noopener">politique de confidentialité de Supabase</a>.</p>
+
+    <h2>Durée de conservation</h2>
+    <p>Tes données de compte sont conservées tant que le compte existe. Si tu le supprimes, elles sont effacées immédiatement et définitivement, sans copie de sauvegarde conservée à cette fin.</p>
 
     <h2>Publicités</h2>
-    <p>MotMix affiche des publicités via <strong>Google AdMob</strong>. Pour diffuser et mesurer les annonces, Google peut collecter des identifiants publicitaires et des données d'usage, conformément à sa propre politique de confidentialité (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>). L'application demande des annonces non personnalisées. L'achat « Sans pubs à vie » supprime toutes les publicités.</p>
+    <p>MotMix affiche des publicités via <strong>Google AdMob</strong>. Pour diffuser et mesurer les annonces, Google peut collecter des identifiants publicitaires et des données d'usage, conformément à sa propre politique de confidentialité (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>). L'application demande des <strong>annonces non personnalisées</strong>. Dans l'Espace économique européen, au Royaume-Uni et en Suisse, un formulaire de consentement s'affiche avant toute publicité&nbsp;; tu peux revenir sur ton choix à tout moment depuis Réglages → «&nbsp;Confidentialité des publicités&nbsp;». L'achat «&nbsp;Sans pubs à vie&nbsp;» supprime toutes les publicités.</p>
 
     <h2>Achats intégrés</h2>
-    <p>Les achats (comme « Sans pubs à vie ») sont traités par Apple via l'App Store. MotMix n'a jamais accès à tes informations de paiement. Tu peux restaurer tes achats depuis la Boutique sur tout appareil connecté au même compte Apple.</p>
+    <p>Les achats (comme «&nbsp;Sans pubs à vie&nbsp;») sont traités par Apple via l'App Store. MotMix n'a jamais accès à tes informations de paiement. Tu peux restaurer tes achats depuis la Boutique sur tout appareil connecté au même compte Apple.</p>
 
     <h2>Enfants</h2>
     <p>MotMix ne s'adresse pas spécifiquement aux enfants de moins de 13&nbsp;ans et ne collecte pas sciemment leurs données personnelles.</p>
 
     <h2>Tes droits</h2>
-    <p>Tu peux effacer tes statistiques depuis Réglages → « Réinitialiser », ou toutes les données de l'app en la désinstallant. Pour toute question relative à tes données, écris à <a href="mailto:clement.haond08@gmail.com">clement.haond08@gmail.com</a>.</p>
+    <p>Tu peux à tout moment&nbsp;:</p>
+    <ul>
+      <li><strong>supprimer ton compte</strong> depuis Profil → «&nbsp;Supprimer mon compte&nbsp;». Tout ce que nos serveurs contiennent à ton sujet est alors effacé immédiatement et définitivement&nbsp;;</li>
+      <li><strong>te déconnecter</strong> depuis le Profil&nbsp;: ta progression reste sur l'appareil&nbsp;;</li>
+      <li><strong>effacer tes statistiques</strong> depuis Réglages → «&nbsp;Réinitialiser&nbsp;»&nbsp;;</li>
+      <li><strong>effacer toutes les données locales</strong> en désinstallant l'application.</li>
+    </ul>
+    <p>Conformément au RGPD, tu disposes en outre d'un droit d'accès, de rectification, de limitation, d'opposition et de portabilité sur tes données. Écris à <a href="mailto:clement.haond08@gmail.com">clement.haond08@gmail.com</a> et tu recevras une réponse sous un mois. Tu peux également saisir la CNIL.</p>
 
     <h2>Modifications</h2>
     <p>Cette politique peut évoluer&nbsp;; la date de dernière mise à jour ci-dessus est mise à jour en conséquence.</p>
 
     <h2>Éditeur &amp; contact</h2>
-    <p>MotMix est édité par Clément HAOND.<br>Contact&nbsp;: <a href="mailto:clement.haond08@gmail.com">clement.haond08@gmail.com</a></p>
+    <p>MotMix est édité par Clément HAOND, responsable du traitement.<br>Contact&nbsp;: <a href="mailto:clement.haond08@gmail.com">clement.haond08@gmail.com</a></p>
   </div>
 
   <footer>
